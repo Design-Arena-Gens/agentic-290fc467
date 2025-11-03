@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Mitarsh Energy ? Brand Preview</title>
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <img src="/assets/logo/mitarsh-energy-mark.svg" alt="Mitarsh Energy mark" class="brand-mark" />
+        <span class="brand-name">Mitarsh Energy</span>
+      </div>
+      <button id="themeToggle" class="btn ghost" aria-label="Toggle theme">Toggle theme</button>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Brand Assets</h1>
+        <p>Modern, minimal, and memorable ? optimized for light and dark contexts.</p>
+      </section>
+
+      <section class="grid">
+        <article class="card light">
+          <div class="preview">
+            <img src="/assets/logo/mitarsh-energy-logo.svg" alt="Mitarsh Energy primary logo" />
+          </div>
+          <div class="actions">
+            <a class="btn" href="/assets/logo/mitarsh-energy-logo.svg" download>Download SVG</a>
+            <button class="btn" data-export data-src="/assets/logo/mitarsh-energy-logo.svg" data-name="mitarsh-energy-logo">Download PNG</button>
+            <select class="select" data-size>
+              <option value="1024">1024 px</option>
+              <option value="2048">2048 px</option>
+              <option value="512">512 px</option>
+            </select>
+          </div>
+        </article>
+
+        <article class="card dark">
+          <div class="preview">
+            <img src="/assets/logo/mitarsh-energy-mark.svg" alt="Mitarsh Energy monogram mark" />
+          </div>
+          <div class="actions">
+            <a class="btn" href="/assets/logo/mitarsh-energy-mark.svg" download>Download SVG</a>
+            <button class="btn" data-export data-src="/assets/logo/mitarsh-energy-mark.svg" data-name="mitarsh-energy-mark">Download PNG</button>
+            <select class="select" data-size>
+              <option value="1024">1024 px</option>
+              <option value="2048">2048 px</option>
+              <option value="512">512 px</option>
+            </select>
+          </div>
+        </article>
+      </section>
+
+      <section class="notes">
+        <h2>Usage</h2>
+        <ul>
+          <li>Use the primary logo on light backgrounds.</li>
+          <li>Use the monogram mark for small sizes and dark backgrounds.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small>? <span id="year"></span> Mitarsh Energy</small>
+    </footer>
+
+    <script src="/script.js" defer></script>
+  </body>
+</html>

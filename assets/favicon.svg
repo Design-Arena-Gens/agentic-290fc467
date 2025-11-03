@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 256 256" role="img" aria-label="Mitarsh Energy favicon">
+  <defs>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="strokes" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="108" fill="none" stroke="url(#ring)" stroke-width="24"/>
+  <polyline points="56,168 92,100 128,136 164,100 200,168" fill="none" stroke="url(#strokes)" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
